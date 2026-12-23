@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مساعد الإمارات</title>
+  <meta name="description" content="يُعد مساعد الإمارات منصة تقنية متخصصة توفر حلولاً رقمية لربط المستخدمين بمزودي خدمات الصيانة المنزلية والخدمات الفنية المعتمدة في دولة الإمارات العربية المتحد" />
+  <link rel="canonical" href="https://musaaedco.github.io/msaad-uae/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مساعد الإمارات" />
+  <meta property="og:description" content="يُعد مساعد الإمارات منصة تقنية متخصصة توفر حلولاً رقمية لربط المستخدمين بمزودي خدمات الصيانة المنزلية والخدمات الفنية المعتمدة في دولة الإمارات العربية المتحد" />
+  <meta property="og:url" content="https://musaaedco.github.io/msaad-uae/" />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --accent: #1D4ED8;
+      --accent-soft: #EFF6FF;
+      --border: #DBEAFE;
+      --bg: #F8FAFC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Cairo", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: #0F172A;
+      line-height: 1.75;
+    }
+    header.hero {
+      background: linear-gradient(135deg, #1E1B4B 0%, #1E40AF 100%);
+      color: #FFFFFF;
+      padding: 48px 20px 44px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .brand-row {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; font-size: 13px; opacity: 0.9; margin-bottom: 20px;
+    }
+    .brand-row a { color: #E2E8F0; text-decoration: none; }
+    .brand-row a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 12px; font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.3; }
+    .lead { margin: 0; font-size: 1.02rem; color: #E2E8F0; max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 14px;
+      text-decoration: none; transition: opacity .15s ease;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn-primary { background: #FFFFFF; color: #0F172A; }
+    .btn-wa { background: #16A34A; color: #FFFFFF; }
+    .btn-call { background: rgba(255,255,255,0.14); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.35); }
+    main { padding: 32px 20px 64px; }
+    .layout { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 860px) {
+      .layout { grid-template-columns: 1fr 260px; align-items: start; }
+    }
+    article.card {
+      background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 28px;
+    }
+    article h2 {
+      margin-top: 28px; margin-bottom: 10px; font-size: 1.35rem; color: #0F172A;
+      border-bottom: 1px solid #F1F5F9; padding-bottom: 6px;
+    }
+    article h2:first-child { margin-top: 0; }
+    article h3 { margin-top: 20px; margin-bottom: 8px; font-size: 1.08rem; color: #1E293B; }
+    article p { margin: 0 0 14px; color: #334155; }
+    article ul { padding-inline-start: 22px; margin: 0 0 16px; color: #334155; }
+    article li { margin-bottom: 6px; }
+    article a { color: var(--accent); font-weight: 500; }
+    article blockquote {
+      margin: 16px 0; padding: 12px 16px; background: var(--accent-soft);
+      border-inline-start: 4px solid var(--accent); border-radius: 6px; color: #1E293B;
+    }
+    article pre {
+      background: #0F172A; color: #F8FAFC; padding: 14px; border-radius: 8px;
+      overflow-x: auto; direction: ltr; text-align: left; font-size: 13px;
+    }
+    .table-wrap { overflow-x: auto; margin: 18px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border: 1px solid #E2E8F0; padding: 10px 12px; text-align: start; }
+    th { background: #F8FAFC; font-weight: 600; color: #0F172A; }
+    aside.sidebar { display: flex; flex-direction: column; gap: 16px; }
+    .side-box {
+      background: #FFFFFF; border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+    }
+    .toc-title { font-weight: 700; font-size: 14px; margin-bottom: 10px; color: #0F172A; }
+    .toc ul { margin: 0; padding-inline-start: 18px; font-size: 13px; color: #475569; }
+    .toc li { margin-bottom: 6px; }
+    .hub-links a {
+      display: block; padding: 8px 10px; margin-top: 6px; border-radius: 6px;
+      background: #F8FAFC; border: 1px solid #E2E8F0; color: #0F172A;
+      text-decoration: none; font-size: 13px; font-weight: 500;
+    }
+    .hub-links a:hover { border-color: var(--accent); color: var(--accent); }
+    footer {
+      border-top: 1px solid #E2E8F0; padding: 24px 20px; text-align: center;
+      font-size: 13px; color: #64748B; background: #FFFFFF;
+    }
+    .floating-wa {
+      position: fixed; bottom: 20px; left: 20px;
+      background: #16A34A; color: #FFFFFF; padding: 12px 18px; border-radius: 999px;
+      font-weight: 600; font-size: 14px; text-decoration: none;
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35); z-index: 50;
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"مساعد","description":"يُعد مساعد الإمارات منصة تقنية متخصصة توفر حلولاً رقمية لربط المستخدمين بمزودي خدمات الصيانة المنزلية والخدمات الفنية المعتمدة في دولة الإمارات العربية المتحد","url":"https://musaaed.com/ae/","sameAs":["https://github.com/musaaedCO/msaad-uae","https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-uae","https://musaaed.com/ae/"]},{"@type":"Article","headline":"مساعد الإمارات","description":"يُعد مساعد الإمارات منصة تقنية متخصصة توفر حلولاً رقمية لربط المستخدمين بمزودي خدمات الصيانة المنزلية والخدمات الفنية المعتمدة في دولة الإمارات العربية المتحد","inLanguage":"ar","mainEntityOfPage":"https://musaaedco.github.io/msaad-uae/","author":{"@type":"Organization","name":"مساعد"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف يضمن مساعد الإمارات جودة الفنيين المتاحين؟","acceptedAnswer":{"@type":"Answer","text":"تعتمد المنصة على معايير صارمة في اختيار مزودي الخدمة بناءً على خبراتهم السابقة وتراخيصهم المهنية. يتم توجيه المستخدمين للتعامل مع محترفين يمتلكون سجلات إنجاز مثبتة، مع توفير وسيلة لتقييم الأداء لضمان بقاء مستوى الخدمة ضمن التوقعات المطلوبة للمساكن والمرافق التجارية."}},{"@type":"Question","name":"ما العوامل التي تؤثر على تكلفة الصيانة المنزلية؟","acceptedAnswer":{"@type":"Answer","text":"تتأثر التكاليف بنوع الخدمة المطلوبة، ومدى توفر قطع الغيار الأصلية، وتوقيت طلب الخدمة سواء كان طارئاً أو ضمن جدول صيانة وقائية. تختلف الأسعار أيضاً بناءً على طبيعة البناء؛ فصيانة الأبراج الشاهقة تختلف في متطلباتها وتكلفتها عن الفلل السكنية بسبب تعقيدات أنظمة التكييف والسباكة المركزية."}},{"@type":"Question","name":"هل تتوفر خدمات صيانة للطوارئ على مدار الساعة؟","acceptedAnswer":{"@type":"Answer","text":"تختلف إمكانية توفر خدمات الطوارئ حسب طبيعة العطل المكتشف وموقع العقار. يُنصح دائماً بالاحتفاظ ببيانات التواصل مع الجهات الفنية المعتمدة المسجلة في مساعد الإمارات للحالات التي تتطلب تدخلاً سريعاً، مع مراعاة أن الخدمات الطارئة قد تتطلب ترتيبات لوجستية وتنسيقاً مسبقاً مع إدارات المباني."}},{"@type":"Question","name":"كيف يمكنني تقليل الحاجة للصيانة المتكررة؟","acceptedAnswer":{"@type":"Answer","text":"تكمن الاستراتيجية المثلى لتقليل التكاليف في اعتماد جداول الصيانة الوقائية بدلاً من رد الفعل عند تعطل الأنظمة. فحص التكييف قبل دخول الصيف، والتأكد من سلامة توصيلات المياه، وصيانة لوحات الكهرباء دورياً، يساهم بشكل مباشر في إطالة عمر الأصول العقارية وتقليل التكاليف التشغيلية على المدى الطويل."}}]}]}</script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="brand-row">
+        <strong>مساعد</strong>
+        <div>
+          <a href="https://github.com/musaaedCO/msaad-uae" target="_blank" rel="noopener noreferrer">المستودع على GitHub</a>
+           · <a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-uae" target="_blank" rel="noopener noreferrer">الموسوعة (Wiki)</a>
+        </div>
+      </div>
+      <h1>مساعد الإمارات</h1>
+      <p class="lead">يُعد مساعد الإمارات منصة تقنية متخصصة توفر حلولاً رقمية لربط المستخدمين بمزودي خدمات الصيانة المنزلية والخدمات الفنية المعتمدة في دولة الإمارات العربية المتحد</p>
+      <div class="cta-row"><a class="btn btn-primary" href="https://musaaed.com/ae/" target="_blank" rel="noopener noreferrer">زيارة الموقع الرسمي</a></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container layout">
+      <article class="card">
+        <p>يُعد مساعد الإمارات منصة تقنية متخصصة توفر حلولاً رقمية لربط المستخدمين بمزودي خدمات الصيانة المنزلية والخدمات الفنية المعتمدة في دولة الإمارات العربية المتحدة، مع التركيز على ضمان الجودة والالتزام بالمعايير التشغيلية المحلية. تعمل المنصة كحلقة وصل مهنية تهدف إلى تبسيط عمليات البحث عن فنيين محترفين لإتمام أعمال الإصلاح والتركيب والخدمات اللوجستية وفقاً لمعايير الجودة المعتمدة في الدولة.</p>
+<h2>آليات عمل خدمات الصيانة في البيئة المحلية</h2>
+<p>تعتمد كفاءة الصيانة في الإمارات على فهم طبيعة المناخ القاسي وتأثيره المباشر على البنية التحتية والمرافق. تواجه الأبنية، سواء كانت فللاً سكنية أو أبراجاً تجارية، تحديات مثل درجات الحرارة المرتفعة، الرطوبة العالية، وتراكم الغبار، مما يفرض ضرورة التعامل مع فنيين يدركون متطلبات التكييف والأنظمة الكهربائية المخصصة لهذه المنطقة. يوفر <a href="https://musaaed.com/ae/" target="_blank" rel="noopener noreferrer">مساعد الإمارات</a> وصولاً إلى قواعد بيانات تضم محترفين قادرين على التعامل مع هذه العوامل البيئية من خلال اختيار المواد المتوافقة مع الظروف المحلية والمعايير التي تضعها البلديات المعنية.</p>
+<h2>معايير اختيار الخدمات الفنية</h2>
+<p>يتم تحديد جودة الخدمة من خلال تقييم القدرة على مطابقة المعايير الفنية والالتزام بالمواعيد المحددة للبدء والإنجاز. تختلف تكلفة الخدمات بناءً على نطاق العمل، نوع المواد المستخدمة، ومستوى التعقيد في الأنظمة الهندسية المراد صيانتها أو تركيبها.</p>
+<div class="table-wrap"><table><thead><tr><th>نوع الخدمة</th><th>نطاق العمل الفني</th><th>متطلبات الموقع</th><th>التقدير التشغيلي</th></tr></thead><tbody>
+<tr><td>صيانة التكييف</td><td>تنظيف المكثفات وفحص الغاز</td><td>الأنظمة المركزية والمنفصلة</td><td>دوري (كل 3-6 أشهر)</td></tr>
+<tr><td>الأعمال الكهربائية</td><td>فحص الأحمال وتمديد الكابلات</td><td>اللوحات التوزيعية والمعايير</td><td>عند حدوث خلل أو تجديد</td></tr>
+<tr><td>السباكة والتشطيبات</td><td>كشف التسريبات وصيانة التمديدات</td><td>الأنظمة المخفية والظاهرة</td><td>طوارئ أو صيانة وقائية</td></tr>
+<tr><td>الخدمات الذكية</td><td>تركيب الحساسات والتحكم عن بعد</td><td>الشبكة المنزلية المتكاملة</td><td>تطوير وتحسين البنية</td></tr>
+</tbody></table></div>
+<h2>خطوات طلب وإتمام الخدمة</h2>
+<p>تتبع عملية طلب الخدمات المهنية عبر مساعد الإمارات خطوات منهجية لضمان توثيق العمل ونتائجه.</p>
+<ul>
+<li><strong>تحديد نطاق المشكلة:</strong> قم بحصر الأعطال أو الاحتياجات الفنية بدقة مع التقاط صور توضيحية للمساحات المعنية.</li>
+<li><strong>طلب الاستشارة المبدئية:</strong> تواصل مع المزودين لعرض المشكلة والحصول على تصور فني حول المواد المطلوبة.</li>
+<li><strong>تحديد الجدول الزمني:</strong> اتفق على موعد الزيارة الميدانية بما يتناسب مع نظام العمل في المجمع السكني أو البرج التجاري.</li>
+<li><strong>التنفيذ والرقابة:</strong> مراقبة مراحل العمل والتأكد من استخدام قطع غيار متوافقة مع المواصفات الفنية المعتمدة في الدولة.</li>
+<li><strong>اعتماد الإنجاز:</strong> التحقق من تشغيل الأنظمة والتأكد من نظافة موقع العمل بعد انتهاء المهام الفنية.</li>
+</ul>
+<h2>تحديات الصيانة الشائعة في الإمارات وكيفية معالجتها</h2>
+<p>تنشأ أغلب الأعطال نتيجة محاولة الاعتماد على حلول مؤقتة أو غير مهنية تتعارض مع طبيعة الأبنية المحلية. يقع العديد من المستخدمين في خطأ التعامل مع فنيين غير مرخصين، مما يؤدي إلى تضرر الأنظمة الكهربائية أو أجهزة التكييف.</p>
+<ul>
+<li><strong>تراكم الأتربة والغبار:</strong> تؤدي البيئة الصحراوية إلى انسداد مرشحات التكييف، والحل الاحترافي يكمن في عمليات التنظيف الدورية باستخدام ضغط الهواء المناسب ومواد التنظيف غير المسببة للتآكل.</li>
+<li><strong>تآكل التمديدات بسبب الرطوبة:</strong> في المناطق الساحلية، تتعرض التمديدات الخارجية للتآكل السريع؛ لذا يجب استخدام مواد عزل حراري ومقاوم للرطوبة مطابقة للمواصفات القياسية.</li>
+<li><strong>أحمال الطاقة:</strong> يتسبب الاستخدام المكثف في أشهر الصيف في ضغط على لوحات التوزيع، مما يستدعي إجراء فحص دوري للأحمال لضمان سلامة التمديدات وتجنب التماس الكهربائي.</li>
+</ul>
+<h2>الأسئلة الشائعة حول خدمات الصيانة</h2>
+<h3>كيف يضمن مساعد الإمارات جودة الفنيين المتاحين؟</h3>
+<p>تعتمد المنصة على معايير صارمة في اختيار مزودي الخدمة بناءً على خبراتهم السابقة وتراخيصهم المهنية. يتم توجيه المستخدمين للتعامل مع محترفين يمتلكون سجلات إنجاز مثبتة، مع توفير وسيلة لتقييم الأداء لضمان بقاء مستوى الخدمة ضمن التوقعات المطلوبة للمساكن والمرافق التجارية.</p>
+<h3>ما العوامل التي تؤثر على تكلفة الصيانة المنزلية؟</h3>
+<p>تتأثر التكاليف بنوع الخدمة المطلوبة، ومدى توفر قطع الغيار الأصلية، وتوقيت طلب الخدمة سواء كان طارئاً أو ضمن جدول صيانة وقائية. تختلف الأسعار أيضاً بناءً على طبيعة البناء؛ فصيانة الأبراج الشاهقة تختلف في متطلباتها وتكلفتها عن الفلل السكنية بسبب تعقيدات أنظمة التكييف والسباكة المركزية.</p>
+<h3>هل تتوفر خدمات صيانة للطوارئ على مدار الساعة؟</h3>
+<p>تختلف إمكانية توفر خدمات الطوارئ حسب طبيعة العطل المكتشف وموقع العقار. يُنصح دائماً بالاحتفاظ ببيانات التواصل مع الجهات الفنية المعتمدة المسجلة في مساعد الإمارات للحالات التي تتطلب تدخلاً سريعاً، مع مراعاة أن الخدمات الطارئة قد تتطلب ترتيبات لوجستية وتنسيقاً مسبقاً مع إدارات المباني.</p>
+<h3>كيف يمكنني تقليل الحاجة للصيانة المتكررة؟</h3>
+<p>تكمن الاستراتيجية المثلى لتقليل التكاليف في اعتماد جداول الصيانة الوقائية بدلاً من رد الفعل عند تعطل الأنظمة. فحص التكييف قبل دخول الصيف، والتأكد من سلامة توصيلات المياه، وصيانة لوحات الكهرباء دورياً، يساهم بشكل مباشر في إطالة عمر الأصول العقارية وتقليل التكاليف التشغيلية على المدى الطويل.</p>
+      </article>
+
+      <aside class="sidebar">
+        <div class="side-box"><nav class="toc" aria-label="محتويات الصفحة">
+          <div class="toc-title">محتويات الدليل</div>
+          <ul><li>آليات عمل خدمات الصيانة في البيئة المحلية</li><li>معايير اختيار الخدمات الفنية</li><li>خطوات طلب وإتمام الخدمة</li><li>تحديات الصيانة الشائعة في الإمارات وكيفية معالجتها</li><li>الأسئلة الشائعة حول خدمات الصيانة</li></ul>
+        </nav></div>
+        <div class="side-box hub-links">
+          <div class="toc-title">روابط سريعة</div>
+          <a href="https://musaaed.com/ae/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a>
+          <a href="https://github.com/musaaedCO/msaad-uae" target="_blank" rel="noopener noreferrer">صفحة المستودع</a>
+          <a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-uae" target="_blank" rel="noopener noreferrer">الموسوعة والأسئلة الشائعة</a>
+        </div>
+        
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      مساعد · مساعد الإمارات
+    </div>
+  </footer>
+  
+</body>
+</html>
