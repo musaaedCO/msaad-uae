@@ -1,0 +1,37 @@
+{
+  "topic": "مساعد الإمارات",
+  "slug": "msaad-uae",
+  "topics": [
+    "water-leak-detection",
+    "saudi-arabia",
+    "plumbing",
+    "rtl",
+    "pest-control",
+    "chimney-cleaning",
+    "maintenance-checklist",
+    "ac-maintenance",
+    "static-site",
+    "water-calculator",
+    "dubai",
+    "github-pages",
+    "riyadh",
+    "insulation",
+    "arabic"
+  ],
+  "sections": [
+    "مساعد الإمارات",
+    "آليات عمل خدمات الصيانة في البيئة المحلية",
+    "معايير اختيار الخدمات الفنية",
+    "خطوات طلب وإتمام الخدمة",
+    "تحديات الصيانة الشائعة في الإمارات وكيفية معالجتها",
+    "الأسئلة الشائعة حول خدمات الصيانة",
+    "كيف يضمن مساعد الإمارات جودة الفنيين المتاحين؟",
+    "ما العوامل التي تؤثر على تكلفة الصيانة المنزلية؟"
+  ],
+  "referenceUrl": "https://musaaed.com/ae/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
